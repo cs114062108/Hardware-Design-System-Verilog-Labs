@@ -1,0 +1,301 @@
+case 1 0 2 push two values: top follows each push
+rst
+push 4e
+check 4e 0 0
+push dd
+check dd 0 0
+end
+case 2 0 2 push three values, pop twice: top returns to older entries
+rst
+push 4f
+push 7e
+push 99
+check 99 0 0
+pop
+check 7e 0 0
+pop
+check 4f 0 0
+end
+case 3 0 2 LIFO order: push 8 values, pop them back in reverse
+rst
+push bc
+push 02
+push f5
+push 34
+push 90
+push ae
+push 81
+push 29
+check 29 0 0
+pop
+check 81 0 0
+pop
+check ae 0 0
+pop
+check 90 0 0
+pop
+check 34 0 0
+pop
+check f5 0 0
+pop
+check 02 0 0
+pop
+check bc 0 0
+pop
+check 00 1 0
+end
+case 4 0 2 random push/pop mix; data changes without push leave top unchanged
+rst
+push 97
+push e3
+check e3 0 0
+pop
+check 97 0 0
+push 28
+check 28 0 0
+pop
+check 97 0 0
+push 49
+check 49 0 0
+pop
+check 97 0 0
+push 7d
+check 7d 0 0
+pop
+check 97 0 0
+push ec
+check ec 0 0
+push fc
+check fc 0 0
+push cc
+check cc 0 0
+push 4b
+check 4b 0 0
+pop
+check cc 0 0
+pop
+check fc 0 0
+end
+case 5 1 3 all 31 entries: full only at 31, then LIFO back to empty
+rst
+push 0b
+check 0b 0 0
+push ab
+push df
+push ad
+push 68
+push 8e
+push 81
+push c9
+push a5
+push 8a
+push 63
+push c8
+push 1c
+push 9c
+push 2d
+push ec
+push fb
+push d2
+push d4
+push 96
+push 7b
+push ce
+push 4c
+push 27
+push ee
+push f7
+push 89
+push 40
+push 65
+push c9
+check c9 0 0
+push 1f
+check 1f 0 1
+check 1f 0 1
+pop
+check c9 0 0
+pop
+check 65 0 0
+pop
+check 40 0 0
+pop
+check 89 0 0
+pop
+check f7 0 0
+pop
+check ee 0 0
+pop
+check 27 0 0
+pop
+check 4c 0 0
+pop
+check ce 0 0
+pop
+check 7b 0 0
+pop
+check 96 0 0
+pop
+check d4 0 0
+pop
+check d2 0 0
+pop
+check fb 0 0
+pop
+check ec 0 0
+pop
+check 2d 0 0
+pop
+check 9c 0 0
+pop
+check 1c 0 0
+pop
+check c8 0 0
+pop
+check 63 0 0
+pop
+check 8a 0 0
+pop
+check a5 0 0
+pop
+check c9 0 0
+pop
+check 81 0 0
+pop
+check 8e 0 0
+pop
+check 68 0 0
+pop
+check ad 0 0
+pop
+check df 0 0
+pop
+check ab 0 0
+pop
+check 0b 0 0
+pop
+check 00 1 0
+end
+case 6 1 2 empty boundary: empty after reset, clears on push, sets on last pop
+rst
+check 00 1 0
+push 7b
+check 7b 0 0
+push ed
+pop
+check 7b 0 0
+pop
+check 00 1 0
+end
+case 7 1 2 full boundary: pop from full clears full, push sets it again
+rst
+push 93
+push 68
+push 9a
+push 18
+push e5
+push 6f
+push 18
+push 75
+push e3
+push 4e
+push e2
+push db
+push 4b
+push 65
+push 11
+push ae
+push 98
+push 92
+push db
+push ca
+push 49
+push 78
+push 0a
+push f0
+push ef
+push cc
+push f4
+push 6b
+push 8b
+push 77
+push 22
+check 22 0 1
+pop
+check 77 0 0
+push 56
+check 56 0 1
+end
+case 8 2 2 asynchronous reset: empty at once, old entries gone
+rst
+push be
+push ed
+push bd
+push 06
+push 92
+arst
+check 00 1 0
+push e8
+check e8 0 0
+pop
+check 00 1 0
+end
+case 9 2 2 invalid requests: pop while empty and push while full are ignored
+rst
+pop
+check 00 1 0
+pop
+check 00 1 0
+push d7
+check d7 0 0
+pop
+check 00 1 0
+push c9
+push d4
+push 51
+push d8
+push 81
+push 30
+push 41
+push 18
+push 49
+push 54
+push 3e
+push 5a
+push a2
+push 56
+push eb
+push b6
+push 2b
+push 36
+push e6
+push 29
+push 60
+push 12
+push a2
+push d5
+push 5d
+push 34
+push b7
+push e9
+push aa
+push 07
+check 07 0 0
+push 6f
+check 6f 0 1
+push 2a
+check 6f 0 1
+pop
+check 07 0 0
+end
+case 10 2 1 push and pop together: pop has priority, data is not pushed
+rst
+push 17
+push 7a
+pushpop e7
+check 17 0 0
+pushpop e0
+check 00 1 0
+pushpop dc
+check 00 1 0
+end

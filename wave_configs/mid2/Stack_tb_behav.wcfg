@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="Stack_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="Stack_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="216.904 ns"></ZoomEndTime>
+      <Cursor1Time time="20.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="151"></NameColumnWidth>
+      <ValueColumnWidth column_width="58"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="16" />
+   <wvobject fp_name="/Stack_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/pop" type="logic">
+      <obj_property name="ElementShortName">pop</obj_property>
+      <obj_property name="ObjectShortName">pop</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/push" type="logic">
+      <obj_property name="ElementShortName">push</obj_property>
+      <obj_property name="ObjectShortName">push</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/dut/valid_pop" type="logic">
+      <obj_property name="ElementShortName">valid_pop</obj_property>
+      <obj_property name="ObjectShortName">valid_pop</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/dut/valid_push" type="logic">
+      <obj_property name="ElementShortName">valid_push</obj_property>
+      <obj_property name="ObjectShortName">valid_push</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/data" type="array">
+      <obj_property name="ElementShortName">data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/dut/ptr" type="array">
+      <obj_property name="ElementShortName">ptr[4:0]</obj_property>
+      <obj_property name="ObjectShortName">ptr[4:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/top" type="array">
+      <obj_property name="ElementShortName">top[7:0]</obj_property>
+      <obj_property name="ObjectShortName">top[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/dut/datas" type="array">
+      <obj_property name="ElementShortName">datas[0:31][7:0]</obj_property>
+      <obj_property name="ObjectShortName">datas[0:31][7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/empty" type="logic">
+      <obj_property name="ElementShortName">empty</obj_property>
+      <obj_property name="ObjectShortName">empty</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/full" type="logic">
+      <obj_property name="ElementShortName">full</obj_property>
+      <obj_property name="ObjectShortName">full</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/cid" type="array">
+      <obj_property name="ElementShortName">cid[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cid[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/score" type="array">
+      <obj_property name="ElementShortName">score[31:0]</obj_property>
+      <obj_property name="ObjectShortName">score[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/pass" type="logic">
+      <obj_property name="ElementShortName">pass</obj_property>
+      <obj_property name="ObjectShortName">pass</obj_property>
+   </wvobject>
+   <wvobject fp_name="/Stack_tb/e_top" type="array">
+      <obj_property name="ElementShortName">e_top[7:0]</obj_property>
+      <obj_property name="ObjectShortName">e_top[7:0]</obj_property>
+   </wvobject>
+</wave_config>

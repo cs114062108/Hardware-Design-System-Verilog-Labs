@@ -1,0 +1,103 @@
+case 1 0 2 reset while busy: ready = 1 and answer = 0 at once, then 66 - 3 = 63
+rst
+num 2f
+op 0
+num 25
+eq 54
+num 6e
+op 0
+num 33
+op 2
+arst
+num 42
+op 1
+num 03
+eq 3f
+end
+case 2 1 2 48 + 68 = 116
+rst
+num 30
+op 0
+num 44
+eq 74
+end
+case 3 1 2 34 - 64 = -30 (negative result)
+rst
+num 22
+op 1
+num 40
+eq e2
+end
+case 4 1 2 44 - 56 - 43 - 5 - 47 = -107 (left associativity)
+rst
+num 2c
+op 1
+num 38
+op 1
+num 2b
+op 1
+num 05
+op 1
+num 2f
+eq 95
+end
+case 5 1 2 67 + 64 = -125 (8-bit wraparound)
+rst
+num 43
+op 0
+num 40
+eq 83
+end
+case 6 2 2 89 AND 103 AND 104 = 64
+rst
+num 59
+op 2
+num 67
+op 2
+num 68
+eq 40
+end
+case 7 2 2 81 OR 72 OR 113 = 121
+rst
+num 51
+op 3
+num 48
+op 3
+num 71
+eq 79
+end
+case 8 2 2 19 - 15 AND 90 = 9 (AND before ADD/SUB)
+rst
+num 13
+op 1
+num 0f
+op 2
+num 5a
+eq 09
+end
+case 9 2 2 0 OR 82 AND 29 = 16 (AND before OR)
+rst
+num 00
+op 3
+num 52
+op 2
+num 1d
+eq 10
+end
+case 10 2 2 78 - 19 OR 28 - 47 - 29 + 32 - 47 = -44 (mixed precedence)
+rst
+num 4e
+op 1
+num 13
+op 3
+num 1c
+op 1
+num 2f
+op 1
+num 1d
+op 0
+num 20
+op 1
+num 2f
+eq d4
+end

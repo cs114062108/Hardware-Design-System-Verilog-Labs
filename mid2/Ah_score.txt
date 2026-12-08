@@ -1,0 +1,4 @@
+PartA: 30/30
+PartB: 8/20
+PartC: 0/20
+PartD: 0/30

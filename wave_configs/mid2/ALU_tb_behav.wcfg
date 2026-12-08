@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="ALU_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="ALU_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="75.803 ns"></ZoomEndTime>
+      <Cursor1Time time="120.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="163"></NameColumnWidth>
+      <ValueColumnWidth column_width="70"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="20" />
+   <wvobject fp_name="/ALU_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/op_code" type="array">
+      <obj_property name="ElementShortName">op_code[2:0]</obj_property>
+      <obj_property name="ObjectShortName">op_code[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/operand_A" type="array">
+      <obj_property name="ElementShortName">operand_A[7:0]</obj_property>
+      <obj_property name="ObjectShortName">operand_A[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/operand_B" type="array">
+      <obj_property name="ElementShortName">operand_B[7:0]</obj_property>
+      <obj_property name="ObjectShortName">operand_B[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/dut/sA" type="array">
+      <obj_property name="ElementShortName">sA[7:0]</obj_property>
+      <obj_property name="ObjectShortName">sA[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/dut/sB" type="array">
+      <obj_property name="ElementShortName">sB[7:0]</obj_property>
+      <obj_property name="ObjectShortName">sB[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/dut/raw_sA_add_sB" type="array">
+      <obj_property name="ElementShortName">raw_sA_add_sB[8:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_sA_add_sB[8:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/dut/raw_sA_sub_sB" type="array">
+      <obj_property name="ElementShortName">raw_sA_sub_sB[8:0]</obj_property>
+      <obj_property name="ObjectShortName">raw_sA_sub_sB[8:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/dut/sA_add_sB" type="array">
+      <obj_property name="ElementShortName">sA_add_sB[7:0]</obj_property>
+      <obj_property name="ObjectShortName">sA_add_sB[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/dut/sA_sub_sB" type="array">
+      <obj_property name="ElementShortName">sA_sub_sB[7:0]</obj_property>
+      <obj_property name="ObjectShortName">sA_sub_sB[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/y" type="array">
+      <obj_property name="ElementShortName">y[7:0]</obj_property>
+      <obj_property name="ObjectShortName">y[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/exp" type="array">
+      <obj_property name="ElementShortName">exp[7:0]</obj_property>
+      <obj_property name="ObjectShortName">exp[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/pass" type="logic">
+      <obj_property name="ElementShortName">pass</obj_property>
+      <obj_property name="ObjectShortName">pass</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/fd" type="array">
+      <obj_property name="ElementShortName">fd[31:0]</obj_property>
+      <obj_property name="ObjectShortName">fd[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/n" type="array">
+      <obj_property name="ElementShortName">n[31:0]</obj_property>
+      <obj_property name="ObjectShortName">n[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/op" type="array">
+      <obj_property name="ElementShortName">op[31:0]</obj_property>
+      <obj_property name="ObjectShortName">op[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/a" type="array">
+      <obj_property name="ElementShortName">a[7:0]</obj_property>
+      <obj_property name="ObjectShortName">a[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/b" type="array">
+      <obj_property name="ElementShortName">b[7:0]</obj_property>
+      <obj_property name="ObjectShortName">b[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/ALU_tb/y_old" type="array">
+      <obj_property name="ElementShortName">y_old[7:0]</obj_property>
+      <obj_property name="ObjectShortName">y_old[7:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+</wave_config>
