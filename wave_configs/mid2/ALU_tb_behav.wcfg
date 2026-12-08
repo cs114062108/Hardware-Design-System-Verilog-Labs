@@ -12,12 +12,12 @@
    </db_ref_list>
    <zoom_setting>
       <ZoomStartTime time="0.000 ns"></ZoomStartTime>
-      <ZoomEndTime time="75.803 ns"></ZoomEndTime>
+      <ZoomEndTime time="99.337 ns"></ZoomEndTime>
       <Cursor1Time time="120.000 ns"></Cursor1Time>
    </zoom_setting>
    <column_width_setting>
       <NameColumnWidth column_width="163"></NameColumnWidth>
-      <ValueColumnWidth column_width="70"></ValueColumnWidth>
+      <ValueColumnWidth column_width="66"></ValueColumnWidth>
    </column_width_setting>
    <WVObjectSize size="20" />
    <wvobject fp_name="/ALU_tb/clk" type="logic">
@@ -89,14 +89,17 @@
    <wvobject fp_name="/ALU_tb/fd" type="array">
       <obj_property name="ElementShortName">fd[31:0]</obj_property>
       <obj_property name="ObjectShortName">fd[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/ALU_tb/n" type="array">
       <obj_property name="ElementShortName">n[31:0]</obj_property>
       <obj_property name="ObjectShortName">n[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/ALU_tb/op" type="array">
       <obj_property name="ElementShortName">op[31:0]</obj_property>
       <obj_property name="ObjectShortName">op[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
    </wvobject>
    <wvobject fp_name="/ALU_tb/a" type="array">
       <obj_property name="ElementShortName">a[7:0]</obj_property>

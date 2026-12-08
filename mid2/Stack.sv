@@ -41,16 +41,24 @@ module Stack (
 		if (rst) begin
 			ptr <= 5'd0;
 			top <= 8'd0;
+			for (int i = 0; i < 32; i++) begin
+				datas[i] <= 8'd0;
+			end
 		end else begin
-			ptr <= next_ptr;
 			if (valid_pop) begin
-				top <= datas[next_ptr];
-				//top <= datas[ptr-1];
+				// Current top before pop: datas[ptr-1]
+				// Next top after pop if will not be empty: datas[next_ptr-1]
+				if (!next_empty) begin
+					top <= datas[next_ptr-1];
+				end else begin
+					top <= 8'd0;
+				end
 			end else if (valid_push) begin
-				//datas[ptr] <= data;
-				datas[next_ptr] <= data;
+				// Insert at ptr, then move ptr
+				datas[ptr] <= data;
 				top <= data;
 			end
+			ptr <= next_ptr;
 		end
 	end
 
